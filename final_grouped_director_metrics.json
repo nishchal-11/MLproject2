@@ -1,0 +1,8 @@
+{
+  "threshold": 20,
+  "max_depth": null,
+  "min_samples_leaf": 1,
+  "accuracy": 0.9760665972944849,
+  "top3_accuracy": 0.9958376690946931,
+  "num_classes": 5
+}
